@@ -23,7 +23,7 @@ window.__ModuleLoader__.load({
     const LS = 'dsh.writing-workbench.'
     const PANEL_ID = 'writing-workbench'
     /* 与 package.json 的 version 保持一致，界面上显示，方便确认浏览器跑的是哪一版 */
-    const VERSION = 'v0.14.0'
+    const VERSION = 'v0.14.1'
     /* 写作工作区：'新建流程' 的目标值，不是真实的会话 id */
     const WORKFLOW_TARGET = 'new'
     const WORKSPACE_NAME = 'DSH-Writing desk'
@@ -1039,8 +1039,8 @@ window.__ModuleLoader__.load({
       id: 'pipeline',
       num: '🎯',
       short: '跑全程',
-      name: '六阶段一条龙',
-      blurb: '不用一步步来：给出主题和素材，模型按六阶段跑完并一次性交稿。',
+      name: '跑全程（起稿六格）',
+      blurb: '给出主题和素材，模型一次跑完 找选题 → 定角度 → 搭结构 → 磨文字 → 促转发 → 过自检，交定稿；排版 / 标题 / 封面仍各自单独做。',
       fields: [
         {
           key: 'brief',
@@ -2917,7 +2917,7 @@ window.__ModuleLoader__.load({
         registerSlot(
           ctx,
           SLOT_SIDEBAR,
-          { name: SLOT_SIDEBAR, id: PANEL_ID, order: 25, label: () => t('panel.label') },
+          { name: SLOT_SIDEBAR, id: PANEL_ID, order: 26, label: () => t('panel.label') },
           WorkbenchIcon,
           'writing-workbench:sidebar-entry',
         )
